@@ -13,15 +13,15 @@ Mod patches are created via toml files, which are simple txt files formatted in 
 
 Each section of the toml is it's own table, so a section called `[DT_Inner_Female]` will add it's information to the DT_Inner_Female DataTable, which contains all the base outfits for girls. Each supported table will have their toml section the same name as the DataTable file it adds to, this helps to keep things clean and easy to understand. However ONLY supported datatables will work adding the name of a unsupported datatable will do nothing.
 
-The formatting information for each section is linked below(if I have written it):
-DT_Inner_Female/DT_Inner_Male
-DT_Boots_Female/DT_Boots_Male
-DT_Gloves_Female/DT_Gloves_Male
-DT_Mask_Female/DT_Mask_Male
-DT_Outer_Female/DT_Outer_Male
-DT_AccessoryPresetDLC_Free
-DT_HairBaseList
-DT_HairBack/DT_HairFront/DT_HairFrontSide/DT_HairOther/DT_HairSide/DT_HairTop
-DT_HairSetList_Female/DT_HairSetList_Male
-DT_AccessoryAttachToList
+The formatting information for each section is linked below(if I have written it):  
+[DT_Inner_Female/DT_Inner_Male](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_Inner_Female-DT_Inner_Male)  
+[DT_Boots_Female/DT_Boots_Male](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_Boots_Female-DT_Boots_Male)  
+[DT_Gloves_Female/DT_Gloves_Male](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_Gloves_Female-DT_Gloves_Male)  
+[DT_Mask_Female/DT_Mask_Male](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_Mask_Female-DT_Mask_Male)  
+[DT_Outer_Female/DT_Outer_Male](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_Outer_Female-DT_Outer_Male)  
+[DT_AccessoryPresetDLC_Free](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_AccessoryPresetDLC_Free)  
+DT_HairBaseList  
+DT_HairBack/DT_HairFront/DT_HairFrontSide/DT_HairOther/DT_HairSide/DT_HairTop  
+DT_HairSetList_Female/DT_HairSetList_Male  
+[DT_AccessoryAttachToList](https://github.com/Code-Vein-Tool-Hub/Revenant-Hunter-Fashion-Framework/wiki/DT_AccessoryAttachToList)  
  
